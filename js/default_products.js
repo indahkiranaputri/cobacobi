@@ -1,0 +1,32 @@
+/* ============================================================
+   default_products.js — Shared default product dataset
+   Digunakan oleh halaman toko dan admin untuk memastikan produk default
+   tersedia saat website baru diakses setelah upload GitHub.
+   ============================================================ */
+
+const defaultProducts = [
+  { id: 1, name: "Glow Radiance Serum", price: 285000, emoji: "✨", image: "image/serum oil.jpg.jpeg", desc: "Serum konsentrat premium dengan kandungan antioksidan tinggi, mencerahkan dan menyamarkan noda hitam.", category: "skincare", hot: true, stock: 15 },
+  { id: 2, name: "Hydrating Ceramide Mist", price: 145000, emoji: "💦", image: "image/gel cream.jpg.jpeg", desc: "Penyegar wajah instan pelindung skin-barrier, menenangkan kulit sensitif kapan pun dan di mana pun.", category: "skincare", hot: false, stock: 25 },
+  { id: 3, name: "Moisture Cloud Lotion", price: 175000, emoji: "☁️", image: "image/mois.jpg.jpeg", desc: "Lotion pelembap ringan dengan finishing lembut, membantu kulit terasa kenyal dan nyaman seharian.", category: "skincare", hot: false, stock: 18 },
+  { id: 4, name: "Cleansing Foam Silk", price: 120000, emoji: "🫧", image: "image/cleansing foam.jpg.jpeg", desc: "Busa halus yang membersihkan lembut tanpa membuat kulit kering, cocok untuk pemakaian harian.", category: "skincare", hot: true, stock: 22 },
+  { id: 5, name: "Shea Infusion Body Butter", price: 185000, emoji: "🧈", image: "image/lotion baru.jpeg", desc: "Krim pelembap tubuh kaya nutrisi dengan aroma relaksasi, mengunci kelembapan hingga 48 jam.", category: "bodycare", hot: false, stock: 18 },
+  { id: 6, name: "Exfoliating Sea Salt Scrub", price: 155000, emoji: "🧼", image: "image/scrub.jpg.jpeg", desc: "Scrub butiran halus untuk mengangkat sel kulit mati, membuat kulit lebih halus dan glowing instan.", category: "bodycare", hot: true, stock: 14 },
+  { id: 7, name: "Velvet Body Wash", price: 135000, emoji: "🚿", image: "image/body wash.jpg.jpeg", desc: "Body wash lembut yang membersihkan sekaligus merawat skin barrier agar tetap kenyal dan wangi.", category: "bodycare", hot: false, stock: 20 },
+  { id: 8, name: "Glow After-Shower Ampoule", price: 205000, emoji: "💫", image: "image/ampoule baru.jpeg", desc: "Ampoule perawatan tubuh untuk efek lembap intens, membantu kulit terasa lebih lembut dan bercahaya.", category: "bodycare", hot: true, stock: 9 },
+  { id: 9, name: "Silk Luxury Hair Oil", price: 210000, emoji: "🧴", image: "image/hair oil.jpg.jpeg", desc: "Minyak rambut eksklusif bernutrisi untuk mengembalikan kilau, melembapkan, dan membantu anti-lepek.", category: "haircare", hot: true, stock: 12 },
+  { id: 10, name: "Silky Repair Conditioner", price: 165000, emoji: "🧴", image: "image/conditioner.jpg.jpeg", desc: "Conditioner dengan formula lembut untuk membantu rambut lebih halus, mudah diatur, dan terasa lebih sehat.", category: "haircare", hot: false, stock: 16 },
+  { id: 11, name: "Gentle Hydrating Shampoo", price: 150000, emoji: "🫧", image: "image/shampo.jpg.jpeg", desc: "Shampoo yang membersihkan secara menyeluruh namun tetap lembut, membantu kulit kepala terasa nyaman.", category: "haircare", hot: false, stock: 19 },
+  { id: 12, name: "Nourishing Hair Treatment", price: 230000, emoji: "🌿", image: "image/hair oil.jpg.jpeg", desc: "Hair treatment untuk menutrisi batang rambut, mengurangi kesan kering, dan menjaga tekstur rambut.", category: "haircare", hot: true, stock: 7 },
+  { id: 13, name: "Velvet Matte Lip Elixir", price: 165000, emoji: "💄", image: "image/lipstik.jpg.jpeg", desc: "Lipstik cair bertekstur beludru dengan warna intens dan tahan lama tanpa membuat bibir kering.", category: "makeup", hot: false, stock: 20 },
+  { id: 14, name: "Longwear Lip Tint", price: 135000, emoji: "🎀", image: "image/liptint.jpg.jpeg", desc: "Lip tint dengan pigmentasi rapi, hasil natural glam yang nyaman dipakai seharian.", category: "makeup", hot: true, stock: 11 },
+  { id: 15, name: "Radiant Highlighter", price: 195000, emoji: "✨", image: "image/highlighter baru.jpeg", desc: "Highlighter berkilau halus untuk memberikan dimensi pada wajah, terlihat sehat dan bercahaya.", category: "makeup", hot: false, stock: 14 },
+  { id: 16, name: "Soft Focus Blush", price: 175000, emoji: "🌸", image: "image/blushon.jpg.jpeg", desc: "Blush natural dengan efek soft focus, mudah dibaurkan untuk tampilan fresh dan elegan.", category: "makeup", hot: true, stock: 13 },
+  { id: 17, name: "Extrait de Parfum - Rose Nude", price: 425000, emoji: "🔮", image: "image/parfum baru 1.jpeg", desc: "Parfum konsentrasi tinggi dengan perpaduan mawar prancis dan vanilla hangat yang memikat.", category: "parfum", hot: true, stock: 8 },
+  { id: 18, name: "Parfum Exquisite - Floral Silk", price: 395000, emoji: "🌺", image: "image/parfum baru 2.jpeg", desc: "Aroma floral yang elegan dan lembut, memberi kesan mewah namun tetap menyenangkan.", category: "parfum", hot: false, stock: 10 },
+  { id: 19, name: "Parfum Signature - Amber Mist", price: 410000, emoji: "🌫️", image: "image/parfum baru 3.jpeg", desc: "Kesan hangat amber dengan nuansa segar yang menempel rapi dan tahan seharian.", category: "parfum", hot: true, stock: 6 },
+  { id: 20, name: "Parfum Premier - Night Velvet", price: 460000, emoji: "🖤", image: "image/parfum 4.jpg.jpeg", desc: "Wangi night velvet yang dalam dan memikat, ideal untuk momen spesial.", category: "parfum", hot: false, stock: 9 },
+  { id: 21, name: "Clay Mask Purifying", price: 155000, emoji: "🧖", image: "image/claymask baru.jpeg", desc: "Clay mask menyegarkan untuk membantu mengangkat kotoran, membuat wajah terasa lebih bersih dan halus.", category: "skincare", hot: false, stock: 16 },
+  { id: 22, name: "Cleansing Oil Ampoule", price: 190000, emoji: "🫒", image: "image/two way cake.jpg.jpeg", desc: "Formula perawatan multifungsi untuk bantu menjaga tampilan kulit tetap halus dan bercahaya.", category: "skincare", hot: true, stock: 8 },
+  { id: 23, name: "Hair Gloss Treatment", price: 205000, emoji: "🪞", image: "image/conditioner.jpg.jpeg", desc: "Hair gloss treatment untuk efek berkilau, membantu rambut terlihat lebih sehat dan terawat.", category: "haircare", hot: true, stock: 11 },
+  { id: 24, name: "Parfum Body Mist - Soft Rose", price: 220000, emoji: "🚿", image: "image/parfum 5.jpg.jpeg", desc: "Body mist ringan dengan aroma soft rose, menyegarkan dan mudah digunakan kapan saja.", category: "parfum", hot: false, stock: 17 }
+];
